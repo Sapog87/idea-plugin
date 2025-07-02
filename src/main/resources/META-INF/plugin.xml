@@ -1,15 +1,42 @@
-<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>org.jetbrains.plugins.template</id>
-    <name>IntelliJ Platform Plugin Template</name>
-    <vendor>JetBrains</vendor>
 
+    <!-- Unique id for this plugin. Must stay constant for the life of the plugin. -->
+    <id>org.intellij.sdk.toolWindow</id>
+
+    <!-- Text to display as name on Settings | Plugin page -->
+    <name>SDK: Tool Window Sample</name>
+
+    <!-- Indicate this plugin can be loaded in all IntelliJ Platform-based products. -->
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
+    <!-- Text to display as description on Settings | Plugin page -->
+    <description>
+        <![CDATA[
+      This sample plugin illustrates how to create your custom tool window.<br>
+      See the
+      <a href="https://plugins.jetbrains.com/docs/intellij/tool-windows.html">Tool Windows</a>
+      for more information.
+    ]]>
+    </description>
+    <change-notes>
+        <![CDATA[
+      <ul>
+        <li><b>2.0.0</b> Convert to Gradle-based plugin.</li>
+        <li><b>1.0.0</b> Release 2018.3 and earlier.</li>
+      </ul>
+    ]]>
+    </change-notes>
+
+    <!-- Text to display as company information on Settings | Plugin page -->
+    <!--    <vendor url="https://plugins.jetbrains.com">IntelliJ Platform SDK</vendor>-->
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="org.jetbrains.plugins.template.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity" />
+        <toolWindow
+                id="AGT"
+                icon="AllIcons.Toolwindows.WebToolWindow"
+                anchor="right"
+                factoryClass="org.jetbrains.plugins.template.factory.AgentToolWindowFactory"
+        />
     </extensions>
+
 </idea-plugin>
