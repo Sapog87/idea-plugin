@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.factory
+package com.github.sapog87.ideaplugin.factory
 
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.wm.ToolWindow

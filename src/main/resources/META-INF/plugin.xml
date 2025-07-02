@@ -35,7 +35,7 @@
                 id="AGT"
                 icon="AllIcons.Toolwindows.WebToolWindow"
                 anchor="right"
-                factoryClass="org.jetbrains.plugins.template.factory.AgentToolWindowFactory"
+                factoryClass="com.github.sapog87.ideaplugin.factory.AgentToolWindowFactory"
         />
     </extensions>
 
