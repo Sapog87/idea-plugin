@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation("chat.giga:langchain4j-gigachat:0.1.8")
+    implementation("chat.giga:langchain4j-gigachat:0.1.14")
 
     intellijPlatform {
         local("C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.2.1")
